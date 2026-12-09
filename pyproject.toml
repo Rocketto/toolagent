@@ -1,0 +1,15 @@
+[project]
+name = "toolagent"
+version = "0.1.0"
+description = "A small provider-agnostic tool-calling agent loop (OpenAI, Claude, Gemini) over plain HTTP, tested offline."
+requires-python = ">=3.10"
+dependencies = ["requests>=2.28"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["toolagent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
